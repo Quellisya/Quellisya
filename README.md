@@ -1,68 +1,25 @@
-# Hi there, I'm Quellisya 👋
+# 你好，我是 Quellisya 👋
 
-> 一个正在学习**网络空间安全**的小白，把踩过的坑和顺手做的小工具都留在这里。
+我在学计算机系统、网络空间安全和强化学习，也在做自己想用的学习工具。最近做的两个项目都源于同一个兴趣：能不能把学习做成一件愿意每天打开、也看得见积累的事？
 
----
+[个人博客](https://quellisya.github.io/) · [全部项目](https://github.com/Quellisya?tab=repositories)
 
-## 🧑‍💻 关于我
+## 最近在学什么
 
-- 🔐 目前在学**网络空间安全**，还在打基础的小白阶段
-- 🏴 已经开始打 **CTF** 题目，以赛促学，在实战里补基础
-- 🧠 同时在学**深度学习 / 强化学习**，对 AI 方向也保持好奇
-- 💻 会写 **Java / C / C++ / Python** 的简单代码，喜欢动手把想法跑起来
-- 📂 在 GitHub 上分享自己的**学习过程**和**实用小工具**
-- ✍️ 最近在努力更新**博客**，把学到的知识和遇到的问题整理成文章
-- ⭐ 如果这里的某个仓库或工具帮到了你，欢迎点个 **Star**，这是我持续更新的最大动力
+- **计算机系统（CSAPP）**：亲手完成了多项实验，包括 Malloc Lab，也整理了动态内存分配和 `mmap` 的图解与 C 示例。
+- **网络空间安全**：在渗透测试与安全评估学习中，用 OWASP Juice Shop 和 DVWA 做过靶场练习，也把 CTF 学习笔记和复盘记在博客里。
+- **强化学习**：学了多臂老虎机和序贯决策中的一些基础问题，开始理解如何在探索新选项与利用已有经验之间做取舍。
 
-## 🛠️ 技术栈
+## 最近做的项目
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+### [知穹 · Cognisphere](https://github.com/Quellisya/Cognisphere)
 
-## 📌 在这里你能找到
+我想把学习本身做成交互式游戏。在知穹里，星球和家园会随着知识体系的建立逐步成形，让学习的积累有一个看得见、能操作的载体。项目把知识整理、检索、答题核验和复习放在同一个工作区里。
 
-| 类型 | 说明 |
-| --- | --- |
-| 📖 学习笔记 | 网络空间安全学习过程中的笔记与总结 |
-| 🧪 练习代码 | 学习时写的 demo、实验和小练习 |
-| 🏴 CTF 记录 | 打过题目的解题思路与复盘 |
-| 🔧 自用工具 | 日常生活中自己写、也确实在用的小工具 |
+做这个项目时，我在交互设计、性能和 AI 生成内容的质量上都遇到了实际问题。我查阅了其他开发者的经验，逐步改进写提示词和验证结果的方式。仓库里也有可复现的浏览器验收，例如验证服务重启后能恢复答题进度，以及两个窗口重复交卷时只保留一份答卷。
 
-> 全部仓库入口 👉 [github.com/Quellisya?tab=repositories](https://github.com/Quellisya?tab=repositories)
+### [大肥鱼学习日历 · DafeiyuStudyPal](https://github.com/Quellisya/DafeiyuStudyPal)
 
-## 🌱 正在学
+我想做一只会陪我打卡、也会根据当天经历写日记的桌宠。大肥鱼会在打卡时出现，结束时可以记录心情，再结合当天的活动生成一篇日记。过几天翻开日历，还能回看那天发生了什么。
 
-- [x] Java / C / C++ / Python 基础语法
-- [x] 网络空间安全入门，已开始刷 CTF 题目
-- [ ] 网络与操作系统基础
-- [ ] 深度学习 / 强化学习
-<!-- 上面的清单可以按自己的实际进度随时修改 -->
-
-## ✍️ 博客
-
-把学习路上的笔记和踩过的坑整理成文章，正在努力更新中：
-
-👉 **[quellisya.github.io](https://quellisya.github.io/)**
-
-## 📊 GitHub 数据
-
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Quellisya&show_icons=true&hide_border=true" alt="Quellisya's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Quellisya&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
-## 📫 联系我
-
-- GitHub：[@Quellisya](https://github.com/Quellisya)
-- 博客：[quellisya.github.io](https://quellisya.github.io/)
-<!-- TODO: 可以补充邮箱、X/Twitter 等联系方式 -->
-
----
-
-<p align="center">
-  <i>Keep learning, keep shipping. 🚀 如果觉得有用，记得点个 ⭐ Star！</i>
-</p>
+项目用 Python 和 Tkinter 实现 Windows 置顶日历，通过 LingChat 桥接角色窗口。启用工作活动汇总后，日历会先在本地生成统计摘要，再交给 LingChat。聊天原文、文件路径和命令留在本机。
